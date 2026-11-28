@@ -1220,4 +1220,4 @@ with methods_tab:
 # ============================================================
 
 st.markdown("---")
-st.caption("The Invisible Workforce · Lebanon · Exploratory and explanatory data storytelling")I 
+st.caption("The Invisible Workforce · Lebanon · Exploratory and explanatory data storytelling")
